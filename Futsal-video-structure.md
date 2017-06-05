@@ -1,5 +1,8 @@
 # Futsal video
 
+## Video save path
+- `/DCIM/FutsalManager/`
+
 ## Format
 - .mp4
 
