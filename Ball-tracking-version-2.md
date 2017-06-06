@@ -1,1 +1,1 @@
-![Android Camera Preview](https://futsal-manager.slack.com/files/stories2/F5PC1HS3F/screenshot_2017-06-06-20-51-59.jpg)
+![Android Camera Preview](https://files.slack.com/files-pri/T41RJKJ75-F5PC1HS3F/screenshot_2017-06-06-20-51-59.jpg)
