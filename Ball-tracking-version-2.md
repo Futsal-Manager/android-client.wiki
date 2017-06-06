@@ -2,6 +2,8 @@
 
 ![Ball with giant block far capture](https://lh6.googleusercontent.com/7qKq1Wceque6C5Y9JX7g9qpCf2ykXcxuXtot_y7Ff3Tog9XaNOffBrLSnnkHIkVnojMSYX0Yx3CqniA=w2878-h1462)
 
+![Detect ball from android](https://lh4.googleusercontent.com/OUoy1swuduG4cbjBaPEkXOkhh3mz_kp6AKSGhBPNNPdyV7LNMWbdN6Cz6SSnKeNt6EiaDJPhtfIPC0U=w2876-h1462)
+
 ```
 06-06 20:52:09.643 14363-14363/com.futsal.manager D/FutsalManager: [OpenCVModuleProcesser] {DetectCircleFromFrameImage} (Ball Position: 221.5 447.0)
 06-06 20:52:09.893 14363-14363/com.futsal.manager D/FutsalManager: [OpenCVModuleProcesser] {DetectCircleFromFrameImage} (Ball Position: 208.0 432.0)
