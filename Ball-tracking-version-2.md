@@ -1,4 +1,4 @@
-![Android Camera Preview](https://files.slack.com/files-pri/T41RJKJ75-F5PC1HS3F/screenshot_2017-06-06-20-51-59.jpg)
+![Android Camera Preview](https://lh6.googleusercontent.com/NCIFia7oFiNY4radKkT0SIvm4C4JBNER1Y0iFukjLe8qqH1Qybs3hpcdmFWI4Q5MtpVId6vi-cOYGf4=w2878-h1462)
 
 ```
 06-06 20:52:09.643 14363-14363/com.futsal.manager D/FutsalManager: [OpenCVModuleProcesser] {DetectCircleFromFrameImage} (Ball Position: 221.5 447.0)
