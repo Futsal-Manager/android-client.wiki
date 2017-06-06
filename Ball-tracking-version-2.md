@@ -21,8 +21,7 @@
 
 ## In Android
 
-![Detect ball from android](https://lh4.googleusercontent.com/OUoy1swuduG4cbjBaPEkXOkhh3mz_kp6AKSGhBPNNPdyV7LNMWbdN6Cz6SSnKeNt6EiaDJPhtfIPC
-0U=w2876-h1462)
+![Detect ball from android](https://lh4.googleusercontent.com/OUoy1swuduG4cbjBaPEkXOkhh3mz_kp6AKSGhBPNNPdyV7LNMWbdN6Cz6SSnKeNt6EiaDJPhtfIPC0U=w2876-h1462)
 - The red line is half of screen height which is detect ball cutline.
 
 ```
